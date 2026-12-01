@@ -72,7 +72,9 @@ function tmuxinit() {
 }
 alias tx=tmuxinit
 alias ta="tmux a"
-if [ "$TMUX" = "" ]; then tx; fi
+if [[ -z ${TMUX:-} && -z ${HC_TERMINAL_ID:-} && ${TERM_PROGRAM:-} != herdr ]]; then
+  tx
+fi
 
 # ------------------------------------------
 # ZSH
