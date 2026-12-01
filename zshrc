@@ -213,12 +213,6 @@ export PATH="${JAVA_HOME}/bin:${PATH}"
 # ------------------------------------------
 # Google Cloud
 # ------------------------------------------
-# The next line updates PATH for the Google Cloud SDK.
-if [ -f '/Users/jetrooper/Google/google-cloud-sdk/path.zsh.inc' ]; then . '/Users/jetrooper/Google/google-cloud-sdk/path.zsh.inc'; fi
-
-# The next line enables shell command completion for gcloud.
-if [ -f '/Users/jetrooper/Google/google-cloud-sdk/completion.zsh.inc' ]; then . '/Users/jetrooper/Google/google-cloud-sdk/completion.zsh.inc'; fi
-
 # >>> conda initialize >>>
 # !! Contents within this block are managed by 'conda init' !!
 __conda_setup="$('/Users/jetrooper/miniconda3/bin/conda' 'shell.zsh' 'hook' 2> /dev/null)"
@@ -233,3 +227,12 @@ else
 fi
 unset __conda_setup
 # <<< conda initialize <<<
+
+# The next line updates PATH for the Google Cloud SDK.
+if [ -f '/Users/jet_bookipi/Downloads/google-cloud-sdk/path.zsh.inc' ]; then . '/Users/jet_bookipi/Downloads/google-cloud-sdk/path.zsh.inc'; fi
+
+# The next line enables shell command completion for gcloud.
+if [ -f '/Users/jet_bookipi/Downloads/google-cloud-sdk/completion.zsh.inc' ]; then . '/Users/jet_bookipi/Downloads/google-cloud-sdk/completion.zsh.inc'; fi
+
+# Added by the Postman CLI installer
+export PATH='/Users/jet_bookipi/.local/bin':"$PATH"
